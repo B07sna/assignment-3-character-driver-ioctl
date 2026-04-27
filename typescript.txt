@@ -1,0 +1,83 @@
+Script started on 2026-04-27 02:29:45+00:00 [COMMAND=" echo "=== /proc/devices ===" cat /proc/devices echo "" echo "=== Running test_chardev with value 42 ===" ./test_chardev 42 echo "" echo "=== Running test_chardev with value 999 ===" ./test_chardev 999 echo "" echo "=== dmesg (last 10 lines) ===" dmesg | tail -10 " <not executed on terminal>]
+=== /proc/devices ===
+Character devices:
+  1 mem
+  4 /dev/vc/0
+  4 tty
+  4 ttyS
+  5 /dev/tty
+  5 /dev/console
+  5 /dev/ptmx
+  5 ttyprintk
+  7 vcs
+ 10 misc
+ 13 input
+ 21 sg
+ 29 fb
+ 89 i2c
+108 ppp
+116 alsa
+128 ptm
+136 pts
+180 usb
+189 usb_device
+202 cpu/msr
+204 ttyMAX
+226 drm
+241 ece373_chardev
+242 ttyDBC
+243 bsg
+244 watchdog
+245 remoteproc
+246 ptp
+247 pps
+248 rtc
+249 dma_heap
+250 dax
+251 dimmctl
+252 ndctl
+253 tpm
+254 gpiochip
+261 accel
+
+Block devices:
+  7 loop
+  8 sd
+  9 md
+ 11 sr
+ 65 sd
+ 66 sd
+ 67 sd
+ 68 sd
+ 69 sd
+ 70 sd
+ 71 sd
+128 sd
+129 sd
+130 sd
+131 sd
+132 sd
+133 sd
+134 sd
+135 sd
+252 device-mapper
+253 virtblk
+254 mdp
+259 blkext
+
+=== Running test_chardev with value 42 ===
+=== ECE 373 Assignment 3 – ioctl Test ===
+Opened /dev/ece373_chardev (fd=3)
+ioctl write: sent value    = 42
+ioctl read:  received value = 42
+
+=== Running test_chardev with value 999 ===
+=== ECE 373 Assignment 3 – ioctl Test ===
+Opened /dev/ece373_chardev (fd=3)
+ioctl write: sent value    = 999
+ioctl read:  received value = 999
+
+=== dmesg (last 10 lines) ===
+dmesg: read kernel buffer failed: Operation not permitted
+
+Script done on 2026-04-27 02:29:45+00:00 [COMMAND_EXIT_CODE="0"]
